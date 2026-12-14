@@ -1,0 +1,23 @@
+{
+  "name": "java-study",
+  // Outing과 같은 베이스 이미지 (Ubuntu 24.04)
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "25",
+      "jdkDistro": "tem",
+      // 2주차에 `gradle init`으로 프로젝트를 만들 때 한 번 쓰고, 이후에는 ./gradlew(래퍼)를 쓴다
+      "installGradle": true
+    },
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "editorconfig.editorconfig"
+      ]
+    }
+  },
+  "remoteUser": "vscode"
+}

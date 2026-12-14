@@ -1,0 +1,24 @@
+# 컴파일 결과 (javac -d out) — 소스에서 언제든 다시 만들 수 있으므로 커밋하지 않는다
+out/
+
+# Gradle (2주차부터)
+.gradle/
+build/
+
+# VS Code Java가 만들 수 있는 출력 폴더
+bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 비밀값
+.env
+.env.*
+!.env.example
